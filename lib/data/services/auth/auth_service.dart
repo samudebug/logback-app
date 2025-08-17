@@ -1,0 +1,4 @@
+abstract class IAuthService {
+  Future<void> signUp({required String email, required String password});
+  Future<String> getAuthToken();
+}
